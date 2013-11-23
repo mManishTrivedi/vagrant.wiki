@@ -9,6 +9,7 @@ Add Box
     $ vagrant add box BOX-NAME BOX-URL
 
 **BOX-NAME** : Logical box name
+
 **BOX-URL**  : location of the box
 like  `$ vagrant box add precise64 http://91.kappa.readybytes.in/intranet/downloads/vagrant/boxes/precise64.box`
 
@@ -25,7 +26,7 @@ Its up time
     $ vagrant up
 Now machine will be loaded and boot it. 
 
-Few useful command:
+Few useful commands:
  
 1. Need to get into instance via ssh ` $ vagrant ssh`
 
