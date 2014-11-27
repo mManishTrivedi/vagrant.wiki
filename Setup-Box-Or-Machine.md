@@ -11,9 +11,8 @@ Add Box
 **BOX-NAME** : Logical box name
 
 **BOX-URL**  : location of the box
-like  `$ vagrant box add precise64 http://91.kappa.readybytes.in/intranet/downloads/vagrant/boxes/precise64.box`
+like  `$ vagrant box add precise64 _LINK_OF_PRECISE64.box_`
 
-Here `precise64` is name of box.
 
 Create an instance
 
