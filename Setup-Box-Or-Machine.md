@@ -10,8 +10,8 @@ Add Box
 
 **BOX-NAME** : Logical box name
 
-**BOX-URL**  : location of the box
-like  `$ vagrant box add precise64 _LINK_OF_PRECISE64.box_`
+**BOX-URL**  : location of the box like  
+`$ vagrant box add precise64 _LINK_OF_PRECISE64.box_`
 
 
 Create an instance
