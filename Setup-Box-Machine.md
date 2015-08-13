@@ -1,4 +1,6 @@
-Box is a **pre-made and portable images** of Operating system. so we can just download it and use it. (Like precise32 available her http://files.vagrantup.com/precise32.box)
+Box is a **pre-made and portable images** of Operating system.  
+ 
+You can create it by virtual box OR you can just download it and use it. (Like precise32 available her http://files.vagrantup.com/precise32.box)
 
 Make some folder for vagrant setup 
 
